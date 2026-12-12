@@ -1,0 +1,20 @@
+[plugin]
+slug        = "lolroms"
+name        = "lolroms"
+version     = "0.1.0"
+rpp_version = "1"
+license     = "MIT"
+
+[capabilities]
+search   = "lolroms_plugin.search:Search"
+importer = "lolroms_plugin.search:Importer"
+
+[permissions]
+network  = ["lolroms.com"]
+romm_api = []
+
+[config]
+# Also match files in a platform folder's subfolders: translations (T-En),
+# hacks, re-colored and MSU-1 sets. Subfolders that are another platform's
+# own folder (Mega CD and 32X inside Mega Drive) are never mixed in.
+include_subfolders = { type = "bool", default = false }

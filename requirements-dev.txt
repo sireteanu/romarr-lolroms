@@ -1,0 +1,3 @@
+# ROM Hub, pinned to the revision ROMarr's Docker image ships, for the SDK and manifest checks.
+rom-hub @ https://github.com/BlizzHacker/rom-hub/archive/985ddf50373dc42fcab578ee2792537f02333814.tar.gz
+pytest
